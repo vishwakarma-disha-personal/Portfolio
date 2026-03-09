@@ -1,0 +1,180 @@
+
+{
+    "headerSection": {
+    "logo": "Disha.",
+    "navLinks": [
+      { "id": 1, "name": "About", "href": "#about" },
+      { "id": 2, "name": "Projects", "href": "#projects" },
+      { "id": 3, "name": "Experience", "href": "#experience" },
+      { "id": 4, "name": "Contact", "href": "#contact" }
+    ]
+  },
+    "heroSection": [
+    {
+      "id": 1,
+      "tagline": "Full Stack Developer",
+      "name": "Disha Vishwakarma",
+      "description": "I build scalable and high-performance full-stack web applications using React, Next.js, Node.js, and SQL. I focus on writing clean, maintainable code and designing efficient system architecture that ensures long-term scalability. From crafting intuitive user interfaces to developing robust backend APIs and database structures, I enjoy building end-to-end solutions that deliver real business value and seamless user experiences.",
+      "buttons": [
+        {
+          "id": 1,
+          "text": "View Projects",
+          "href": "#projects",
+          "type": "primary"
+        },
+        {
+          "id": 2,
+          "text": "Download Resume",
+          "href": "/resume.pdf",
+          "type": "secondary"
+        }
+      ]
+    }
+  ],
+  "loaderText": [
+    {
+      "id": 1,
+      "text": "Disha Vishwakarma"
+    }
+  ],
+  "aboutSection": [
+  {
+    "id": 1,
+    "title": "About Me",
+    "headline": "My approach to the work is simple: learn deeply, build intelligently, and deliver value.",
+    "paragraphs": [
+      "I’m Disha Vishwakarma, a full-stack developer passionate about building scalable and user-focused web applications. Over the course of my learning and professional journey, I have worked extensively with technologies like React, Next.js, Node.js, and SQL to create efficient, maintainable, and performant digital solutions.",
+      "I believe in writing clean, structured, and intuitive code that not only solves the problem at hand but also scales gracefully as requirements grow. My approach includes deep understanding of user needs, collaborative problem solving, and a focus on practical outcomes that benefit end-users and stakeholders.",
+      "I enjoy working on both frontend and backend aspects of applications — from crafting responsive user interfaces to architecting secure and scalable APIs and database structures. I am continuously expanding my understanding of modern tools and best practices so that every project I build is both functional and delightful.",
+      "When I’m not coding, I love exploring new technologies, reading about software engineering trends, and contributing to open-source communities. I’m always excited to take on new challenges and collaborate on impactful projects."
+    ]
+  }
+],
+  "title": "Tech Stack",
+  "subtitle": "Technologies I use to build scalable and production-ready applications.",
+  "categories": [
+    {
+      "name": "Frontend",
+      "items": ["HTML", "CSS", "JavaScript", "React", "Next.js", "Tailwind CSS"]
+    },
+    {
+      "name": "Backend",
+      "items": ["Node.js", "Express.js"]
+    },
+    {
+      "name": "Database",
+      "items": ["MongoDB", "MySQL"]
+    },
+    {
+      "name": "Tools",
+      "items": ["Git", "GitHub", "VS Code", "Postman"]
+    }
+  ],
+  "servicesSection": {
+  "title": "What I Do",
+  "services": [
+    {
+      "id": 1,
+      "title": "Frontend Development",
+      "description": "Responsive UI using React, Next.js, Tailwind with pixel-perfect design."
+    },
+    {
+      "id": 2,
+      "title": "Backend Development",
+      "description": "Node.js, Express, MongoDB & MySQL APIs with secure architecture."
+    },
+    {
+      "id": 3,
+      "title": "Full Stack Solutions",
+      "description": "End-to-end web applications with scalable deployment."
+    }
+  ]
+},
+  "projectsSection": {
+  "title": "Featured Projects",
+  "projects": [
+    {
+      "id": 1,
+      "title": "Stock Market Prediction",
+      "description": "Deep Reinforcement Learning based stock prediction model."
+    },
+    {
+      "id": 2,
+      "title": "Job Portal Website",
+      "description": "Full-stack job listing portal built with MERN stack."
+    },
+    {
+      "id": 3,
+      "title": "Youiocean.com",
+      "description": "Crafting UI/UX That Engages, Converts, and Elevates Your Brand."
+    },
+    {
+      "id": 4,
+      "title": "algoocean.com",
+      "description": "Most companies choose between Fast, Secure, or Beautiful. We engineer all three. By controlling the entire stack, from the UI to the infrastructure, we deliver digital excellence without trade-offs."
+    },
+    {
+      "id": 5,
+      "title": "Saynize.ai",
+      "description": "AI Personalized Video Platform for scalable customer engagement. Saynize transforms a single master video into thousands of dynamic, data-driven versions integrated with CRM and ecommerce platforms."
+    }
+  ]
+},
+  "title": "Work Experience",
+  "experiences": [
+    {
+      "role": "Designer & Developer",
+      "company": "Graphic Era University",
+      "duration": "July 2022 — Present",
+      "description": [
+        "Launched production-ready websites including hospital and university portals, increasing engagement by 25%.",
+        "Developed appointment booking system resulting in 80+ bookings per day and improved operational efficiency.",
+        "Built centralized online onboarding hub for students and streamlined administrative workflows."
+      ]
+    },
+    {
+      "role": "Google DSC Lead",
+      "company": "Google Developers",
+      "duration": "August 2020 — August 2021",
+      "description": [
+        "Expanded student club reach by over 1400% across 4 online platforms.",
+        "Conducted 30+ successful technical events in Web, Cloud and Mobile domains.",
+        "Led 10-member internal team to execute end-to-end events and student products."
+      ]
+    }
+  ],
+  "contactData": {
+  "title": "It's time to talk! Contact me",
+  "email": "vishwakarmadisha450@gmail.com",
+  "description": "Best way to reach out is via email or simply fill out the form below. I love connecting with new people and discussing exciting opportunities.",
+  "socials": [
+    { "name": "Twitter", "url": "#" },
+    { "name": "GitHub", "url": "#" },
+    { "name": "LinkedIn", "url": "#" },
+    { "name": "Instagram", "url": "#" }
+  ],
+  "tags": [
+    "Interested In Hiring!",
+    "Some Chit-Chat!"
+  ]
+},
+  "githubSection": {
+    "title": "GitHub Activity",
+    "username": "yourusername",
+    "theme": "radical",
+    "stats": [
+      {
+        "type": "stats",
+        "alt": "GitHub Stats"
+      },
+      {
+        "type": "streak",
+        "alt": "GitHub Streak"
+      },
+      {
+        "type": "languages",
+        "alt": "Top Languages"
+      }
+    ]
+  }
+}
